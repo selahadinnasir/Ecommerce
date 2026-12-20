@@ -16,4 +16,4 @@ frontend/dist/
 frontend/build/
 
 # deloyment steps, and note
-deployment.md
+deployment
